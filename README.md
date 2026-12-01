@@ -7,11 +7,10 @@
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
-- 👨‍💻 All of my projects are available at [https://animated-queijadas-1a32a4.netlify.app/](https://animated-queijadas-1a32a4.netlify.app/)
 
 - 💬 Ask me about **JAVA,SQL,HTML.C.WEB DESIGN.**
 
-- 📫 How to reach me **adithyaofficial1605@gmail.com**
+- 📫 How to reach me **adithyavisithalam@gmail.com**
 
 - 📄 Know about my experiences [https://go.fliplink.me/view/1BC085DA-3BFB-4A64-88B3-82009F576FD1](https://go.fliplink.me/view/1BC085DA-3BFB-4A64-88B3-82009F576FD1)
 
